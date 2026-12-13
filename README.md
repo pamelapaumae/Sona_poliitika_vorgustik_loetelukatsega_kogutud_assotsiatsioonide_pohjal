@@ -12,6 +12,7 @@ muuta välimust ja filtreid ning vaadata andmetabelit.
 
 Faile saab alla laadida ka siit repositooriumist ja avada Gephi programmis. Programmi saab alla laadida [siit](https://gephi.org).
 
+
 Kui võrgustike lingid ei avane, teen nii:
 1. Lae mõlemad GEXF-vormingus failid alla
 2. Mine [Gephi Lite veebilehele](https://lite.gephi.org/v1.1.2/)
