@@ -1,2 +1,2 @@
 # Sona_poliitika_vorgustik_loetelukatsega_kogutud_assotsiatsioonide_pohjal
-Sõna poliitika võrgustikud GEXF-failidena, vaadatavad Gephi programmis ja Gephi Lite veebilehel
+Sõna poliitika võrgustikud GEXF-vormingus failidena, vaadatavad Gephi programmis ja Gephi Lite veebilehel
