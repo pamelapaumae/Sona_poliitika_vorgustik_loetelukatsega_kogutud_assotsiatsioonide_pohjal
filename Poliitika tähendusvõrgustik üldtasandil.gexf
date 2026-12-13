@@ -1,0 +1,2397 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gexf xmlns="http://gexf.net/1.3" version="1.3" xmlns:viz="http://gexf.net/1.3/viz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://gexf.net/1.3 http://gexf.net/1.3/gexf.xsd">
+  <meta lastmodifieddate="2026-12-13">
+    <creator>Gephi 0.10.1</creator>
+    <title></title>
+    <description></description>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static">
+    <attributes class="node" mode="static">
+      <attribute id="sagedus" title="sagedus" type="integer"/>
+      <attribute id="kognitiivne esilduvus" title="kognitiivne esilduvus" type="double"/>
+      <attribute id="modularity_class" title="Modularity Class" type="integer">
+        <default>0</default>
+      </attribute>
+      <attribute id="degree" title="Degree" type="integer">
+        <default>0</default>
+      </attribute>
+      <attribute id="eccentricity" title="Eccentricity" type="double">
+        <default>0.0</default>
+      </attribute>
+      <attribute id="closnesscentrality" title="Closeness Centrality" type="double">
+        <default>0.0</default>
+      </attribute>
+      <attribute id="harmonicclosnesscentrality" title="Harmonic Closeness Centrality" type="double">
+        <default>0.0</default>
+      </attribute>
+      <attribute id="betweenesscentrality" title="Betweenness Centrality" type="double">
+        <default>0.0</default>
+      </attribute>
+    </attributes>
+    <nodes>
+      <node id="poliitika" label="poliitika">
+        <attvalues>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="88"/>
+          <attvalue for="eccentricity" value="3.0"/>
+          <attvalue for="closnesscentrality" value="0.7866666666666666"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.8700564971751411"/>
+          <attvalue for="betweenesscentrality" value="5242.696915992504"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="3.2991934" y="328.72043"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="riigikogu" label="riigikogu">
+        <attvalues>
+          <attvalue for="sagedus" value="83"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0689"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="33"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.543778801843318"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.6207627118644067"/>
+          <attvalue for="betweenesscentrality" value="219.93174325674323"/>
+        </attvalues>
+        <viz:size value="30.0"/>
+        <viz:position x="-58.006733" y="-17.546978"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="valitsus" label="valitsus">
+        <attvalues>
+          <attvalue for="sagedus" value="70"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0535"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="25"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.5267857142857143"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5882768361581922"/>
+          <attvalue for="betweenesscentrality" value="229.63768078326908"/>
+        </attvalues>
+        <viz:size value="25.510204"/>
+        <viz:position x="-193.81592" y="75.7794"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="erakond" label="erakond">
+        <attvalues>
+          <attvalue for="sagedus" value="75"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0508"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="29"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.5339366515837104"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.6038135593220338"/>
+          <attvalue for="betweenesscentrality" value="546.1894512350394"/>
+        </attvalues>
+        <viz:size value="24.723034"/>
+        <viz:position x="-344.7749" y="-78.09848"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="poliitik" label="poliitik">
+        <attvalues>
+          <attvalue for="sagedus" value="50"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0507"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="17"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.49372384937238495"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5444915254237291"/>
+          <attvalue for="betweenesscentrality" value="44.05282119840944"/>
+        </attvalues>
+        <viz:size value="24.693878"/>
+        <viz:position x="-22.383547" y="79.29548"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="valimised" label="valimised">
+        <attvalues>
+          <attvalue for="sagedus" value="76"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0473"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="32"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.5388127853881278"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.6151129943502824"/>
+          <attvalue for="betweenesscentrality" value="550.3804990760873"/>
+        </attvalues>
+        <viz:size value="23.702623"/>
+        <viz:position x="-124.99537" y="-190.98012"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="vőim" label="võim">
+        <attvalues>
+          <attvalue for="sagedus" value="41"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0381"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="23"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.5198237885462555"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5783898305084745"/>
+          <attvalue for="betweenesscentrality" value="123.17518037518037"/>
+        </attvalues>
+        <viz:size value="21.020409"/>
+        <viz:position x="140.14783" y="-66.974304"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="demokraatia" label="demokraatia">
+        <attvalues>
+          <attvalue for="sagedus" value="40"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0292"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="20"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.5086206896551724"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5628531073446328"/>
+          <attvalue for="betweenesscentrality" value="529.2754513460393"/>
+        </attvalues>
+        <viz:size value="18.425655"/>
+        <viz:position x="60.522667" y="133.16133"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="minister" label="minister">
+        <attvalues>
+          <attvalue for="sagedus" value="38"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0224"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="16"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4896265560165975"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5388418079096049"/>
+          <attvalue for="betweenesscentrality" value="20.076680672268907"/>
+        </attvalues>
+        <viz:size value="16.44315"/>
+        <viz:position x="-150.09566" y="-68.402306"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="seadused" label="seadused">
+        <attvalues>
+          <attvalue for="sagedus" value="42"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0206"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="16"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.5"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5459039548022602"/>
+          <attvalue for="betweenesscentrality" value="137.5564425770308"/>
+        </attvalues>
+        <viz:size value="15.918367"/>
+        <viz:position x="18.289473" y="-133.43648"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="peaminister" label="peaminister">
+        <attvalues>
+          <attvalue for="sagedus" value="30"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0204"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="14"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.48760330578512395"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5317796610169495"/>
+          <attvalue for="betweenesscentrality" value="10.876190476190477"/>
+        </attvalues>
+        <viz:size value="15.860058"/>
+        <viz:position x="-300.53043" y="46.82648"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="korruptsioon" label="korruptsioon">
+        <attvalues>
+          <attvalue for="sagedus" value="34"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0201"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="15"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4896265560165975"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5367231638418082"/>
+          <attvalue for="betweenesscentrality" value="143.60016552075373"/>
+        </attvalues>
+        <viz:size value="15.772594"/>
+        <viz:position x="97.15108" y="25.32833"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="valetamine" label="valetamine">
+        <attvalues>
+          <attvalue for="sagedus" value="25"/>
+          <attvalue for="kognitiivne esilduvus" value="0.02"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="9"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.46825396825396826"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5035310734463282"/>
+          <attvalue for="betweenesscentrality" value="126.33888888888885"/>
+        </attvalues>
+        <viz:size value="15.743441"/>
+        <viz:position x="183.19043" y="-142.12857"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="riigijuhtimine" label="riigijuhtimine">
+        <attvalues>
+          <attvalue for="sagedus" value="13"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0196"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4627450980392157"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4858757062146897"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="15.626822"/>
+        <viz:position x="-123.91152" y="27.858524"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="partei" label="partei">
+        <attvalues>
+          <attvalue for="sagedus" value="28"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0188"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="14"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.49166666666666664"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5346045197740116"/>
+          <attvalue for="betweenesscentrality" value="45.044005014593274"/>
+        </attvalues>
+        <viz:size value="15.393586"/>
+        <viz:position x="-110.41124" y="128.93347"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="räpane" label="räpane">
+        <attvalues>
+          <attvalue for="sagedus" value="14"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0188"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44866920152091255"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47457627118644125"/>
+          <attvalue for="betweenesscentrality" value="0.058823529411764705"/>
+        </attvalues>
+        <viz:size value="15.393586"/>
+        <viz:position x="185.17754" y="36.55697"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="parlament" label="parlament">
+        <attvalues>
+          <attvalue for="sagedus" value="22"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0156"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="10"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4777327935222672"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5134180790960455"/>
+          <attvalue for="betweenesscentrality" value="0.9874671080553432"/>
+        </attvalues>
+        <viz:size value="14.460642"/>
+        <viz:position x="-164.36522" y="-3.4596984"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="raha" label="raha">
+        <attvalues>
+          <attvalue for="sagedus" value="25"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0154"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="11"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4738955823293173"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5141242937853111"/>
+          <attvalue for="betweenesscentrality" value="8.647326692914929"/>
+        </attvalues>
+        <viz:size value="14.402332"/>
+        <viz:position x="54.713905" y="-49.58899"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="riik" label="riik">
+        <attvalues>
+          <attvalue for="sagedus" value="25"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0154"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="13"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.49166666666666664"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5317796610169494"/>
+          <attvalue for="betweenesscentrality" value="26.008802308802316"/>
+        </attvalues>
+        <viz:size value="14.402332"/>
+        <viz:position x="-76.52943" y="206.88142"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="kompromiss" label="kompromiss">
+        <attvalues>
+          <attvalue for="sagedus" value="18"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0153"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="degree" value="5"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.45038167938931295"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47881355932203445"/>
+          <attvalue for="betweenesscentrality" value="118.5"/>
+        </attvalues>
+        <viz:size value="14.3731785"/>
+        <viz:position x="170.70958" y="185.66841"/>
+        <viz:color r="255" g="209" b="248"/>
+      </node>
+      <node id="valitsemine" label="valitsemine">
+        <attvalues>
+          <attvalue for="sagedus" value="23"/>
+          <attvalue for="kognitiivne esilduvus" value="0.015"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="7"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4701195219123506"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.49929378531073487"/>
+          <attvalue for="betweenesscentrality" value="0.1588235294117647"/>
+        </attvalues>
+        <viz:size value="14.285714"/>
+        <viz:position x="-16.135939" y="165.84285"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="koalitsioon" label="koalitsioon">
+        <attvalues>
+          <attvalue for="sagedus" value="32"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0146"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="degree" value="9"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4738955823293173"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5077683615819213"/>
+          <attvalue for="betweenesscentrality" value="1.975490196078431"/>
+        </attvalues>
+        <viz:size value="14.169096"/>
+        <viz:position x="-173.06247" y="-123.29322"/>
+        <viz:color r="172" g="189" b="126"/>
+      </node>
+      <node id="president" label="president">
+        <attvalues>
+          <attvalue for="sagedus" value="22"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0131"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="12"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4816326530612245"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5218926553672321"/>
+          <attvalue for="betweenesscentrality" value="4.075396825396825"/>
+        </attvalues>
+        <viz:size value="13.731778"/>
+        <viz:position x="-217.74734" y="-55.587864"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="vastutus" label="vastutus">
+        <attvalues>
+          <attvalue for="sagedus" value="14"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0127"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4555984555984556"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.48022598870056543"/>
+          <attvalue for="betweenesscentrality" value="3.6190476190476195"/>
+        </attvalues>
+        <viz:size value="13.61516"/>
+        <viz:position x="168.6196" y="247.20387"/>
+        <viz:color r="255" g="209" b="248"/>
+      </node>
+      <node id="opositsioon" label="opositsioon">
+        <attvalues>
+          <attvalue for="sagedus" value="30"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0126"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="degree" value="11"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4777327935222672"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5162429378531077"/>
+          <attvalue for="betweenesscentrality" value="4.63501400560224"/>
+        </attvalues>
+        <viz:size value="13.586006"/>
+        <viz:position x="-212.785" y="-166.09993"/>
+        <viz:color r="172" g="189" b="126"/>
+      </node>
+      <node id="Kaja Kallas" label="Kaja Kallas">
+        <attvalues>
+          <attvalue for="sagedus" value="12"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0125"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46892655367231695"/>
+          <attvalue for="betweenesscentrality" value="0.5"/>
+        </attvalues>
+        <viz:size value="13.556851"/>
+        <viz:position x="34.153416" y="41.34193"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="juhtimine" label="juhtimine">
+        <attvalues>
+          <attvalue for="sagedus" value="15"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0125"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="degree" value="5"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.45038167938931295"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47881355932203445"/>
+          <attvalue for="betweenesscentrality" value="3.25"/>
+        </attvalues>
+        <viz:size value="13.556851"/>
+        <viz:position x="101.18661" y="230.77571"/>
+        <viz:color r="255" g="209" b="248"/>
+      </node>
+      <node id="kokkulepped" label="kokkulepped">
+        <attvalues>
+          <attvalue for="sagedus" value="20"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0124"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="5"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4573643410852713"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4837570621468932"/>
+          <attvalue for="betweenesscentrality" value="7.2"/>
+        </attvalues>
+        <viz:size value="13.527697"/>
+        <viz:position x="116.96756" y="81.47682"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="ühiskond" label="ühiskond">
+        <attvalues>
+          <attvalue for="sagedus" value="16"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0117"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44696969696969696"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47316384180791016"/>
+          <attvalue for="betweenesscentrality" value="0.25"/>
+        </attvalues>
+        <viz:size value="13.323615"/>
+        <viz:position x="118.74437" y="276.23813"/>
+        <viz:color r="255" g="209" b="248"/>
+      </node>
+      <node id="maksud" label="maksud">
+        <attvalues>
+          <attvalue for="sagedus" value="22"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0112"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="9"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4777327935222672"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5105932203389835"/>
+          <attvalue for="betweenesscentrality" value="119.7019230769231"/>
+        </attvalues>
+        <viz:size value="13.177843"/>
+        <viz:position x="-38.00489" y="-178.3386"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="skandaal" label="skandaal">
+        <attvalues>
+          <attvalue for="sagedus" value="15"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0108"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="6"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4627450980392157"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.49152542372881397"/>
+          <attvalue for="betweenesscentrality" value="0.625"/>
+        </attvalues>
+        <viz:size value="13.061224"/>
+        <viz:position x="-179.04878" y="188.01874"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="eelarve" label="eelarve">
+        <attvalues>
+          <attvalue for="sagedus" value="19"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0104"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="7"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4555984555984556"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.48870056497175196"/>
+          <attvalue for="betweenesscentrality" value="4.385714285714285"/>
+        </attvalues>
+        <viz:size value="12.944607"/>
+        <viz:position x="-14.960089" y="-86.48258"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="populism" label="populism">
+        <attvalues>
+          <attvalue for="sagedus" value="21"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0103"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="7"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4701195219123506"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.49929378531073487"/>
+          <attvalue for="betweenesscentrality" value="41.73095238095237"/>
+        </attvalues>
+        <viz:size value="12.915452"/>
+        <viz:position x="27.832174" y="-233.64055"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="otsused" label="otsused">
+        <attvalues>
+          <attvalue for="sagedus" value="13"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0103"/>
+          <attvalue for="modularity_class" value="3"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44866920152091255"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47457627118644125"/>
+          <attvalue for="betweenesscentrality" value="117.33333333333334"/>
+        </attvalues>
+        <viz:size value="12.915452"/>
+        <viz:position x="147.65497" y="-199.39455"/>
+        <viz:color r="248" g="162" b="161"/>
+      </node>
+      <node id="lubadused" label="lubadused">
+        <attvalues>
+          <attvalue for="sagedus" value="17"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0081"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="7"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.472"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5007062146892659"/>
+          <attvalue for="betweenesscentrality" value="4.828571428571429"/>
+        </attvalues>
+        <viz:size value="12.274053"/>
+        <viz:position x="100.34001" y="-141.35323"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="demagoogia" label="demagoogia">
+        <attvalues>
+          <attvalue for="sagedus" value="12"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0079"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44360902255639095"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46468926553672374"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="12.215744"/>
+        <viz:position x="185.82254" y="-23.479403"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="keeruline" label="keeruline">
+        <attvalues>
+          <attvalue for="sagedus" value="9"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0078"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="12.186589"/>
+        <viz:position x="178.11066" y="360.8545"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="sőda" label="sõda">
+        <attvalues>
+          <attvalue for="sagedus" value="16"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0077"/>
+          <attvalue for="modularity_class" value="4"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4521072796934866"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4774011299435033"/>
+          <attvalue for="betweenesscentrality" value="233.0"/>
+        </attvalues>
+        <viz:size value="12.157434"/>
+        <viz:position x="-290.4389" y="150.69102"/>
+        <viz:color r="214" g="204" b="184"/>
+      </node>
+      <node id="vaidlused" label="vaidlused">
+        <attvalues>
+          <attvalue for="sagedus" value="12"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0077"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4555984555984556"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.48022598870056543"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="12.157434"/>
+        <viz:position x="-97.687996" y="-107.03352"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="vajalik" label="vajalik">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0077"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="12.157434"/>
+        <viz:position x="249.29375" y="287.65576"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="julgeolekupoliitika" label="julgeolekupoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0077"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="12.157434"/>
+        <viz:position x="-172.91609" y="286.79358"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="istung" label="istung">
+        <attvalues>
+          <attvalue for="sagedus" value="14"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0073"/>
+          <attvalue for="modularity_class" value="3"/>
+          <attvalue for="degree" value="5"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.45038167938931295"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47881355932203445"/>
+          <attvalue for="betweenesscentrality" value="117.33333333333331"/>
+        </attvalues>
+        <viz:size value="12.040816"/>
+        <viz:position x="67.95253" y="-112.928185"/>
+        <viz:color r="248" g="162" b="161"/>
+      </node>
+      <node id="välispoliitika" label="välispoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="10"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0071"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.45384615384615384"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4781073446327689"/>
+          <attvalue for="betweenesscentrality" value="191.50000000000009"/>
+        </attvalues>
+        <viz:size value="11.982508"/>
+        <viz:position x="295.42905" y="-27.024336"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="ministeerium" label="ministeerium">
+        <attvalues>
+          <attvalue for="sagedus" value="17"/>
+          <attvalue for="kognitiivne esilduvus" value="0.007"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="9"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.47580645161290325"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.5091807909604523"/>
+          <attvalue for="betweenesscentrality" value="0.6017528223410576"/>
+        </attvalues>
+        <viz:size value="11.953353"/>
+        <viz:position x="-252.10596" y="-110.20363"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="valelikkus" label="valelikkus">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0068"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.895044"/>
+        <viz:position x="-73.066315" y="422.12903"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="politoloogia" label="politoloogia">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0068"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44360902255639095"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46468926553672374"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.895044"/>
+        <viz:position x="-151.8479" y="241.04578"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="segadus" label="segadus">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0066"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.836735"/>
+        <viz:position x="173.58206" y="310.03867"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="mäng" label="mäng">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0064"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.778425"/>
+        <viz:position x="295.74728" y="280.8007"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="obstruktsioon" label="obstruktsioon">
+        <attvalues>
+          <attvalue for="sagedus" value="16"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0064"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="degree" value="7"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4609375"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4922316384180796"/>
+          <attvalue for="betweenesscentrality" value="7.316666666666666"/>
+        </attvalues>
+        <viz:size value="11.778425"/>
+        <viz:position x="-88.58848" y="-324.6094"/>
+        <viz:color r="172" g="189" b="126"/>
+      </node>
+      <node id="huvid" label="huvid">
+        <attvalues>
+          <attvalue for="sagedus" value="8"/>
+          <attvalue for="kognitiivne esilduvus" value="0.006"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4555984555984556"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47740112994350326"/>
+          <attvalue for="betweenesscentrality" value="5.5"/>
+        </attvalues>
+        <viz:size value="11.661808"/>
+        <viz:position x="218.45004" y="220.36798"/>
+        <viz:color r="255" g="209" b="248"/>
+      </node>
+      <node id="arutelu" label="arutelu">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0057"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.574344"/>
+        <viz:position x="197.72862" y="273.48938"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="kavalus" label="kavalus">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0056"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.54519"/>
+        <viz:position x="231.17581" y="346.05173"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="vőimuvőitlus" label="võimuvõitlus">
+        <attvalues>
+          <attvalue for="sagedus" value="9"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0055"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44866920152091255"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.47175141242937907"/>
+          <attvalue for="betweenesscentrality" value="0.2"/>
+        </attvalues>
+        <viz:size value="11.516035"/>
+        <viz:position x="148.751" y="119.62464"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="hääletamine" label="hääletamine">
+        <attvalues>
+          <attvalue for="sagedus" value="9"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0054"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4627450980392157"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.48516949152542416"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.48688"/>
+        <viz:position x="-213.436" y="-282.34018"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="EKRE" label="EKRE">
+        <attvalues>
+          <attvalue for="sagedus" value="7"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0052"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44696969696969696"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.470338983050848"/>
+          <attvalue for="betweenesscentrality" value="1.0"/>
+        </attvalues>
+        <viz:size value="11.428572"/>
+        <viz:position x="188.20074" y="89.61091"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="Toompea" label="Toompea">
+        <attvalues>
+          <attvalue for="sagedus" value="10"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0052"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46892655367231695"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.428572"/>
+        <viz:position x="2.33496" y="15.615845"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="eelnőu" label="eelnõu">
+        <attvalues>
+          <attvalue for="sagedus" value="12"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0051"/>
+          <attvalue for="modularity_class" value="3"/>
+          <attvalue for="degree" value="5"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.45384615384615384"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4816384180790965"/>
+          <attvalue for="betweenesscentrality" value="5.666666666666666"/>
+        </attvalues>
+        <viz:size value="11.399417"/>
+        <viz:position x="76.211334" y="-196.91046"/>
+        <viz:color r="248" g="162" b="161"/>
+      </node>
+      <node id="valed" label="valed">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0049"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.341108"/>
+        <viz:position x="-145.40593" y="333.58557"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="diplomaatia" label="diplomaatia">
+        <attvalues>
+          <attvalue for="sagedus" value="10"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0048"/>
+          <attvalue for="modularity_class" value="6"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46610169491525477"/>
+          <attvalue for="betweenesscentrality" value="117.0"/>
+        </attvalues>
+        <viz:size value="11.311954"/>
+        <viz:position x="-282.13342" y="295.07526"/>
+        <viz:color r="165" g="240" b="172"/>
+      </node>
+      <node id="petmine" label="petmine">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0046"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46610169491525477"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.253644"/>
+        <viz:position x="230.56807" y="-116.965546"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="lehmakauplemine" label="lehmakauplemine">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0046"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46892655367231695"/>
+          <attvalue for="betweenesscentrality" value="0.5"/>
+        </attvalues>
+        <viz:size value="11.253644"/>
+        <viz:position x="-26.297632" y="-298.18134"/>
+        <viz:color r="172" g="189" b="126"/>
+      </node>
+      <node id="süsteem" label="süsteem">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0044"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.195335"/>
+        <viz:position x="265.17877" y="147.66792"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="riigieelarve" label="riigieelarve">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0043"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.166181"/>
+        <viz:position x="313.20407" y="212.81586"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="mőju" label="mőju">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0043"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.166181"/>
+        <viz:position x="260.57175" y="243.81395"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="inimesed" label="inimesed">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0043"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.166181"/>
+        <viz:position x="262.70276" y="197.94846"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="ambitsioon" label="ambitsioon">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0042"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46610169491525477"/>
+          <attvalue for="betweenesscentrality" value="117.0"/>
+        </attvalues>
+        <viz:size value="11.137026"/>
+        <viz:position x="296.29517" y="-131.49365"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="kohalik omavalitsus" label="kohalik omavalitsus">
+        <attvalues>
+          <attvalue for="sagedus" value="11"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0041"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="6"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.466403162055336"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4936440677966106"/>
+          <attvalue for="betweenesscentrality" value="0.1111111111111111"/>
+        </attvalues>
+        <viz:size value="11.107872"/>
+        <viz:position x="-251.86078" y="11.27697"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="omakasu" label="omakasu">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0041"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.107872"/>
+        <viz:position x="-200.41351" y="340.4225"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="debatt" label="debatt">
+        <attvalues>
+          <attvalue for="sagedus" value="13"/>
+          <attvalue for="kognitiivne esilduvus" value="0.004"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4555984555984556"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.48022598870056543"/>
+          <attvalue for="betweenesscentrality" value="0.9666666666666668"/>
+        </attvalues>
+        <viz:size value="11.078717"/>
+        <viz:position x="-27.944891" y="-248.1168"/>
+        <viz:color r="172" g="189" b="126"/>
+      </node>
+      <node id="pettus" label="pettus">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.004"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.078717"/>
+        <viz:position x="336.59195" y="245.49919"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="mőjuvőim" label="mõjuvõim">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0039"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3089005235602094"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.31906779661016926"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.049562"/>
+        <viz:position x="290.343" y="-163.73076"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="omakasupüüdlik" label="omakasupüüdlik">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0038"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.020409"/>
+        <viz:position x="364.84888" y="175.27882"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="rahu" label="rahu">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0038"/>
+          <attvalue for="modularity_class" value="4"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.31216931216931215"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3233050847457624"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="11.020409"/>
+        <viz:position x="-338.28226" y="144.43097"/>
+        <viz:color r="214" g="204" b="184"/>
+      </node>
+      <node id="riigikaitse" label="riigikaitse">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0037"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44360902255639095"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46468926553672374"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.991254"/>
+        <viz:position x="8.212952" y="-34.94716"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="Reformierakond" label="Reformierakond">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0037"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44696969696969696"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.470338983050848"/>
+          <attvalue for="betweenesscentrality" value="117.0"/>
+        </attvalues>
+        <viz:size value="10.991254"/>
+        <viz:position x="247.02412" y="102.64339"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="volikogu" label="volikogu">
+        <attvalues>
+          <attvalue for="sagedus" value="7"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0036"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46610169491525477"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.962099"/>
+        <viz:position x="-243.08212" y="217.15866"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="hariduspoliitika" label="hariduspoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0036"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44528301886792454"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46610169491525477"/>
+          <attvalue for="betweenesscentrality" value="56.49999999999999"/>
+        </attvalues>
+        <viz:size value="10.962099"/>
+        <viz:position x="371.90244" y="58.39399"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="rahanduspoliitika" label="rahanduspoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0035"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4521072796934866"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4738700564971757"/>
+          <attvalue for="betweenesscentrality" value="134.50000000000006"/>
+        </attvalues>
+        <viz:size value="10.932944"/>
+        <viz:position x="391.73065" y="-10.964843"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="julgeolek" label="julgeolek">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0035"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44360902255639095"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46468926553672374"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.932944"/>
+        <viz:position x="-306.98212" y="258.60144"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="bürokraatia" label="bürokraatia">
+        <attvalues>
+          <attvalue for="sagedus" value="9"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0035"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.932944"/>
+        <viz:position x="311.30203" y="160.78561"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="tegevuskava" label="tegevuskava">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0034"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.90379"/>
+        <viz:position x="226.39354" y="-208.64725"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="poliitikakujundamine" label="poliitikakujundamine">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0034"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.90379"/>
+        <viz:position x="381.4953" y="130.42952"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="silmakirjalikkus" label="silmakirjalikkus">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0034"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.90379"/>
+        <viz:position x="-238.90411" y="370.01215"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="läbirääkimised" label="läbirääkimised">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0034"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.90379"/>
+        <viz:position x="-152.44553" y="397.58688"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="poliitbroiler" label="poliitbroiler">
+        <attvalues>
+          <attvalue for="sagedus" value="9"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0034"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.34911242603550297"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3689265536723165"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.90379"/>
+        <viz:position x="-309.38168" y="-249.02908"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="kaitsepoliitika" label="kaitsepoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0034"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4521072796934866"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.4738700564971757"/>
+          <attvalue for="betweenesscentrality" value="74.49999999999991"/>
+        </attvalues>
+        <viz:size value="10.90379"/>
+        <viz:position x="297.5001" y="-61.303284"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="strateegia" label="strateegia">
+        <attvalues>
+          <attvalue for="sagedus" value="8"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0033"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44360902255639095"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46468926553672374"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.874636"/>
+        <viz:position x="221.8164" y="13.070349"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="vassimine" label="vassimine">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0032"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.845481"/>
+        <viz:position x="310.11548" y="115.70398"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="rahvas" label="rahvas">
+        <attvalues>
+          <attvalue for="sagedus" value="7"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0032"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.35542168674698793"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3802259887005652"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.845481"/>
+        <viz:position x="-68.311516" y="-273.70264"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="tsirkus" label="tsirkus">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0031"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.31978319783197834"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3329096045197738"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.816326"/>
+        <viz:position x="226.5312" y="-168.51665"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="majanduspoliitika" label="majanduspoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0031"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.31382978723404253"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.327966101694915"/>
+          <attvalue for="betweenesscentrality" value="1.0"/>
+        </attvalues>
+        <viz:size value="10.816326"/>
+        <viz:position x="406.07974" y="34.38987"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="Euroopa Liit" label="Euroopa Liit">
+        <attvalues>
+          <attvalue for="sagedus" value="8"/>
+          <attvalue for="kognitiivne esilduvus" value="0.003"/>
+          <attvalue for="modularity_class" value="10"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.787172"/>
+        <viz:position x="-413.8281" y="107.39801"/>
+        <viz:color r="237" g="199" b="152"/>
+      </node>
+      <node id="uudised" label="uudised">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0029"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.758018"/>
+        <viz:position x="-212.05501" y="256.28903"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="majandus" label="majandus">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0029"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44360902255639095"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46468926553672374"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.758018"/>
+        <viz:position x="-308.24097" y="230.492"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="ideoloogia" label="ideoloogia">
+        <attvalues>
+          <attvalue for="sagedus" value="8"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0028"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.44360902255639095"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46468926553672374"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.728863"/>
+        <viz:position x="204.89104" y="-51.794205"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="kampaania" label="kampaania">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0027"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.35119047619047616"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.37245762711864416"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.699709"/>
+        <viz:position x="-104.38213" y="-243.25746"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="areng" label="areng">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0026"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.329608938547486"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.34519774011299437"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.670554"/>
+        <viz:position x="153.02454" y="10.6574"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="valikud" label="valikud">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0025"/>
+          <attvalue for="modularity_class" value="3"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3105263157894737"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.32189265536723133"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.641399"/>
+        <viz:position x="174.62679" y="-237.33002"/>
+        <viz:color r="248" g="162" b="161"/>
+      </node>
+      <node id="fraktsioon" label="fraktsioon">
+        <attvalues>
+          <attvalue for="sagedus" value="7"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0024"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.34911242603550297"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3689265536723165"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.612245"/>
+        <viz:position x="-356.04477" y="-189.02953"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="suhted" label="suhted">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0024"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3460410557184751"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.36398305084745775"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.612245"/>
+        <viz:position x="-232.93286" y="145.8612"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="tarkus" label="tarkus">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0024"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="4.0"/>
+          <attvalue for="closnesscentrality" value="0.4419475655430712"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.46045197740113053"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.612245"/>
+        <viz:position x="320.82782" y="73.1666"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="välissuhted" label="välissuhted">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0023"/>
+          <attvalue for="modularity_class" value="6"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3089005235602094"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.31906779661016926"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.583091"/>
+        <viz:position x="-311.10605" y="317.9322"/>
+        <viz:color r="165" g="240" b="172"/>
+      </node>
+      <node id="koostöö" label="koostöö">
+        <attvalues>
+          <attvalue for="sagedus" value="6"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0023"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3113456464379947"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.32330508474576247"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.583091"/>
+        <viz:position x="228.66112" y="170.79239"/>
+        <viz:color r="255" g="209" b="248"/>
+      </node>
+      <node id="sisepoliitika" label="sisepoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0023"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3129973474801061"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.32372881355932176"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.583091"/>
+        <viz:position x="305.7016" y="18.320915"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="sotsiaalpoliitika" label="sotsiaalpoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0021"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="4"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.31891891891891894"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3413841807909603"/>
+          <attvalue for="betweenesscentrality" value="119.49999999999999"/>
+        </attvalues>
+        <viz:size value="10.524781"/>
+        <viz:position x="369.03152" y="-77.57171"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="seadusandlus" label="seadusandlus">
+        <attvalues>
+          <attvalue for="sagedus" value="5"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0021"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="3"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3630769230769231"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3936440677966103"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.524781"/>
+        <viz:position x="-50.643898" y="-120.29082"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="valimiskampaania" label="valimiskampaania">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0019"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.35119047619047616"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.37245762711864416"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.466473"/>
+        <viz:position x="-16.046453" y="-406.16687"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="diktatuur" label="diktatuur">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0019"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.33810888252148996"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.35480225988700553"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.466473"/>
+        <viz:position x="224.17252" y="132.98572"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="polis" label="polis">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0014"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.33810888252148996"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.35480225988700553"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.3207"/>
+        <viz:position x="261.91986" y="44.983192"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="Venemaa" label="Venemaa">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0013"/>
+          <attvalue for="modularity_class" value="11"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.291545"/>
+        <viz:position x="171.98915" y="-285.1048"/>
+        <viz:color r="157" g="219" b="186"/>
+      </node>
+      <node id="kultuuripoliitika" label="kultuuripoliitika">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0013"/>
+          <attvalue for="modularity_class" value="5"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="6.0"/>
+          <attvalue for="closnesscentrality" value="0.24229979466119098"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.2535310734463275"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.291545"/>
+        <viz:position x="372.03003" y="-103.11807"/>
+        <viz:color r="255" g="197" b="133"/>
+      </node>
+      <node id="komisjon" label="komisjon">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0013"/>
+          <attvalue for="modularity_class" value="3"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3113456464379947"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.32330508474576247"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.291545"/>
+        <viz:position x="112.52843" y="-222.7407"/>
+        <viz:color r="248" g="162" b="161"/>
+      </node>
+      <node id="määrus" label="määrus">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0013"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3342776203966006"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3491525423728814"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.291545"/>
+        <viz:position x="32.85339" y="-183.84988"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="vastandumine" label="vastandumine">
+        <attvalues>
+          <attvalue for="sagedus" value="4"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0013"/>
+          <attvalue for="modularity_class" value="14"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.291545"/>
+        <viz:position x="383.03967" y="-179.45323"/>
+        <viz:color r="255" g="188" b="154"/>
+      </node>
+      <node id="őigusriik" label="õigusriik">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0012"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.33810888252148996"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.35480225988700553"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.262391"/>
+        <viz:position x="229.14642" y="66.87757"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="konservatiivne" label="konservatiivne">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0012"/>
+          <attvalue for="modularity_class" value="7"/>
+          <attvalue for="degree" value="2"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.35119047619047616"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.3745762711864408"/>
+          <attvalue for="betweenesscentrality" value="117.00000000000001"/>
+        </attvalues>
+        <viz:size value="10.262391"/>
+        <viz:position x="-452.9959" y="-7.5688133"/>
+        <viz:color r="191" g="207" b="229"/>
+      </node>
+      <node id="liberaalne" label="liberaalne">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0011"/>
+          <attvalue for="modularity_class" value="7"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="6.0"/>
+          <attvalue for="closnesscentrality" value="0.26048565121412803"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.272457627118644"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.233236"/>
+        <viz:position x="-457.5784" y="23.12751"/>
+        <viz:color r="191" g="207" b="229"/>
+      </node>
+      <node id="hääletus" label="hääletus">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.0011"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.35119047619047616"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.37245762711864416"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.233236"/>
+        <viz:position x="-163.13115" y="-258.14203"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="parempoolne" label="parempoolne">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.001"/>
+          <attvalue for="modularity_class" value="8"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.204082"/>
+        <viz:position x="290.7647" y="-345.31253"/>
+        <viz:color r="226" g="225" b="127"/>
+      </node>
+      <node id="vasakpoolne" label="vasakpoolne">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="0.001"/>
+          <attvalue for="modularity_class" value="8"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.204082"/>
+        <viz:position x="280.77234" y="-323.43607"/>
+        <viz:color r="226" g="225" b="127"/>
+      </node>
+      <node id="autokraatia" label="autokraatia">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="0.001"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.33810888252148996"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.35480225988700553"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.204082"/>
+        <viz:position x="112.36715" y="161.04138"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="kriis" label="kriis">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="9.0E-4"/>
+          <attvalue for="modularity_class" value="4"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.31216931216931215"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.32330508474576247"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.174927"/>
+        <viz:position x="-306.5257" y="184.47392"/>
+        <viz:color r="214" g="204" b="184"/>
+      </node>
+      <node id="sotsiaaldemokraadid" label="sotsiaaldemokraadid">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="9.0E-4"/>
+          <attvalue for="modularity_class" value="9"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.174927"/>
+        <viz:position x="232.30418" y="-388.83987"/>
+        <viz:color r="250" g="203" b="120"/>
+      </node>
+      <node id="Isamaa" label="Isamaa">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="9.0E-4"/>
+          <attvalue for="modularity_class" value="9"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.174927"/>
+        <viz:position x="205.12949" y="-366.83594"/>
+        <viz:color r="250" g="203" b="120"/>
+      </node>
+      <node id="Keskerakond" label="Keskerakond">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="9.0E-4"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.30971128608923887"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.32048022598870035"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.174927"/>
+        <viz:position x="283.39774" y="89.2303"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="toetused" label="toetused">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="8.0E-4"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="5.0"/>
+          <attvalue for="closnesscentrality" value="0.3241758241758242"/>
+          <attvalue for="harmonicclosnesscentrality" value="0.33644067796610155"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.145773"/>
+        <viz:position x="65.47588" y="-277.57938"/>
+        <viz:color r="146" g="228" b="229"/>
+      </node>
+      <node id="NATO" label="NATO">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="8.0E-4"/>
+          <attvalue for="modularity_class" value="10"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.145773"/>
+        <viz:position x="-407.1796" y="143.5575"/>
+        <viz:color r="237" g="199" b="152"/>
+      </node>
+      <node id="Euroopa" label="Euroopa">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="8.0E-4"/>
+          <attvalue for="modularity_class" value="11"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.145773"/>
+        <viz:position x="181.67566" y="-306.17557"/>
+        <viz:color r="157" g="219" b="186"/>
+      </node>
+      <node id="vasakpoolsus" label="vasakpoolsus">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="7.0E-4"/>
+          <attvalue for="modularity_class" value="12"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.116618"/>
+        <viz:position x="328.39618" y="-289.57455"/>
+        <viz:color r="250" g="191" b="203"/>
+      </node>
+      <node id="parempoolsus" label="parempoolsus">
+        <attvalues>
+          <attvalue for="sagedus" value="3"/>
+          <attvalue for="kognitiivne esilduvus" value="7.0E-4"/>
+          <attvalue for="modularity_class" value="12"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.116618"/>
+        <viz:position x="303.95306" y="-268.34464"/>
+        <viz:color r="250" g="191" b="203"/>
+      </node>
+      <node id="liberaalid" label="liberaalid">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="6.0E-4"/>
+          <attvalue for="modularity_class" value="13"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.087463"/>
+        <viz:position x="364.77856" y="-243.24521"/>
+        <viz:color r="255" g="195" b="192"/>
+      </node>
+      <node id="konservatiivid" label="konservatiivid">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="6.0E-4"/>
+          <attvalue for="modularity_class" value="13"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.087463"/>
+        <viz:position x="370.5646" y="-220.23004"/>
+        <viz:color r="255" g="195" b="192"/>
+      </node>
+      <node id="näilisus" label="näilisus">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="4.0E-4"/>
+          <attvalue for="modularity_class" value="14"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.029155"/>
+        <viz:position x="394.0369" y="-149.15834"/>
+        <viz:color r="255" g="188" b="154"/>
+      </node>
+      <node id="liberalism" label="liberalism">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="3.0E-4"/>
+          <attvalue for="modularity_class" value="15"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="88.68431" y="-359.292"/>
+        <viz:color r="211" g="232" b="159"/>
+      </node>
+      <node id="konservatism" label="konservatism">
+        <attvalues>
+          <attvalue for="sagedus" value="2"/>
+          <attvalue for="kognitiivne esilduvus" value="3.0E-4"/>
+          <attvalue for="modularity_class" value="15"/>
+          <attvalue for="degree" value="1"/>
+          <attvalue for="eccentricity" value="1.0"/>
+          <attvalue for="closnesscentrality" value="1.0"/>
+          <attvalue for="harmonicclosnesscentrality" value="1.0"/>
+          <attvalue for="betweenesscentrality" value="0.0"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="79.37089" y="-381.6276"/>
+        <viz:color r="211" g="232" b="159"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="poliitika" target="ühiskond" weight="8.4286"/>
+      <edge id="1" source="poliitika" target="vőim" weight="23.5714"/>
+      <edge id="2" source="poliitika" target="demokraatia" weight="21.8571"/>
+      <edge id="3" source="poliitika" target="riik" weight="14.7143"/>
+      <edge id="4" source="poliitika" target="majandus" weight="2.0"/>
+      <edge id="5" source="poliitika" target="julgeolek" weight="2.2857"/>
+      <edge id="6" source="poliitika" target="vastutus" weight="8.2857"/>
+      <edge id="7" source="poliitika" target="räpane" weight="10.2857"/>
+      <edge id="8" source="poliitika" target="skandaal" weight="6.5714"/>
+      <edge id="9" source="poliitika" target="sőda" weight="4.4286"/>
+      <edge id="10" source="poliitika" target="koalitsioon" weight="9.5714"/>
+      <edge id="11" source="poliitika" target="opositsioon" weight="8.0"/>
+      <edge id="12" source="poliitika" target="demagoogia" weight="5.7143"/>
+      <edge id="13" source="poliitika" target="valetamine" weight="13.1429"/>
+      <edge id="14" source="poliitika" target="erakond" weight="34.0"/>
+      <edge id="15" source="poliitika" target="korruptsioon" weight="12.1429"/>
+      <edge id="16" source="poliitika" target="silmakirjalikkus" weight="2.0"/>
+      <edge id="17" source="poliitika" target="valitsus" weight="37.0"/>
+      <edge id="18" source="poliitika" target="riigikogu" weight="46.7143"/>
+      <edge id="19" source="poliitika" target="strateegia" weight="2.5714"/>
+      <edge id="20" source="poliitika" target="lubadused" weight="5.2857"/>
+      <edge id="21" source="poliitika" target="maksud" weight="10.4286"/>
+      <edge id="22" source="poliitika" target="seadused" weight="12.4286"/>
+      <edge id="23" source="poliitika" target="valimised" weight="29.5714"/>
+      <edge id="24" source="poliitika" target="otsused" weight="6.7143"/>
+      <edge id="25" source="poliitika" target="Kaja Kallas" weight="8.1429"/>
+      <edge id="26" source="poliitika" target="segadus" weight="4.0"/>
+      <edge id="27" source="poliitika" target="vassimine" weight="2.0"/>
+      <edge id="28" source="poliitika" target="süsteem" weight="2.5714"/>
+      <edge id="29" source="poliitika" target="kokkulepped" weight="7.4286"/>
+      <edge id="30" source="poliitika" target="kompromiss" weight="9.7143"/>
+      <edge id="31" source="poliitika" target="riigijuhtimine" weight="10.1429"/>
+      <edge id="32" source="poliitika" target="minister" weight="16.5714"/>
+      <edge id="33" source="poliitika" target="valitsemine" weight="11.8571"/>
+      <edge id="34" source="poliitika" target="ideoloogia" weight="2.5714"/>
+      <edge id="35" source="poliitika" target="vajalik" weight="3.4286"/>
+      <edge id="36" source="poliitika" target="keeruline" weight="4.7143"/>
+      <edge id="37" source="poliitika" target="juhtimine" weight="7.5714"/>
+      <edge id="38" source="poliitika" target="populism" weight="5.0"/>
+      <edge id="39" source="poliitika" target="president" weight="7.2857"/>
+      <edge id="40" source="poliitika" target="kohalik omavalitsus" weight="2.0"/>
+      <edge id="41" source="poliitika" target="peaminister" weight="12.7143"/>
+      <edge id="42" source="poliitika" target="mäng" weight="3.5714"/>
+      <edge id="43" source="poliitika" target="huvid" weight="4.0"/>
+      <edge id="44" source="poliitika" target="poliitik" weight="34.2857"/>
+      <edge id="45" source="poliitika" target="istung" weight="3.2857"/>
+      <edge id="46" source="poliitika" target="poliitikakujundamine" weight="2.0"/>
+      <edge id="47" source="poliitika" target="debatt" weight="2.1429"/>
+      <edge id="48" source="poliitika" target="riigieelarve" weight="2.2857"/>
+      <edge id="49" source="poliitika" target="hääletamine" weight="3.1429"/>
+      <edge id="50" source="poliitika" target="vőimuvőitlus" weight="4.1429"/>
+      <edge id="51" source="poliitika" target="valed" weight="3.5714"/>
+      <edge id="52" source="poliitika" target="pettus" weight="2.5714"/>
+      <edge id="53" source="poliitika" target="omakasupüüdlik" weight="2.1429"/>
+      <edge id="54" source="poliitika" target="arutelu" weight="3.4286"/>
+      <edge id="55" source="poliitika" target="riigikaitse" weight="2.1429"/>
+      <edge id="56" source="poliitika" target="petmine" weight="2.7143"/>
+      <edge id="57" source="poliitika" target="ambitsioon" weight="2.4286"/>
+      <edge id="58" source="poliitika" target="raha" weight="8.4286"/>
+      <edge id="59" source="poliitika" target="EKRE" weight="3.7143"/>
+      <edge id="60" source="poliitika" target="valelikkus" weight="3.2857"/>
+      <edge id="61" source="poliitika" target="välispoliitika" weight="5.1429"/>
+      <edge id="62" source="poliitika" target="rahanduspoliitika" weight="2.7143"/>
+      <edge id="63" source="poliitika" target="lehmakauplemine" weight="2.8571"/>
+      <edge id="64" source="poliitika" target="obstruktsioon" weight="3.0"/>
+      <edge id="65" source="poliitika" target="partei" weight="12.2857"/>
+      <edge id="66" source="poliitika" target="eelarve" weight="6.4286"/>
+      <edge id="67" source="poliitika" target="hariduspoliitika" weight="2.1429"/>
+      <edge id="68" source="poliitika" target="Toompea" weight="2.5714"/>
+      <edge id="69" source="poliitika" target="kavalus" weight="3.0"/>
+      <edge id="70" source="poliitika" target="bürokraatia" weight="2.1429"/>
+      <edge id="71" source="poliitika" target="vaidlused" weight="5.1429"/>
+      <edge id="72" source="poliitika" target="parlament" weight="10.1429"/>
+      <edge id="73" source="poliitika" target="uudised" weight="2.0"/>
+      <edge id="74" source="poliitika" target="ministeerium" weight="3.4286"/>
+      <edge id="75" source="poliitika" target="eelnőu" weight="2.0"/>
+      <edge id="76" source="poliitika" target="omakasu" weight="2.0"/>
+      <edge id="77" source="poliitika" target="tarkus" weight="2.0"/>
+      <edge id="78" source="poliitika" target="diplomaatia" weight="2.0"/>
+      <edge id="79" source="poliitika" target="Reformierakond" weight="2.1429"/>
+      <edge id="80" source="poliitika" target="läbirääkimised" weight="2.1429"/>
+      <edge id="81" source="poliitika" target="volikogu" weight="2.0"/>
+      <edge id="82" source="poliitika" target="inimesed" weight="2.2857"/>
+      <edge id="83" source="poliitika" target="politoloogia" weight="3.2857"/>
+      <edge id="84" source="poliitika" target="tegevuskava" weight="2.0"/>
+      <edge id="85" source="poliitika" target="julgeolekupoliitika" weight="2.0"/>
+      <edge id="86" source="poliitika" target="kaitsepoliitika" weight="2.0"/>
+      <edge id="87" source="poliitika" target="mőju" weight="2.2857"/>
+      <edge id="88" source="demokraatia" target="vőim" weight="2.0"/>
+      <edge id="89" source="julgeolek" target="majandus" weight="2.0"/>
+      <edge id="90" source="koalitsioon" target="opositsioon" weight="27.0"/>
+      <edge id="91" source="demagoogia" target="vőim" weight="4.0"/>
+      <edge id="92" source="valetamine" target="vőim" weight="2.3333"/>
+      <edge id="93" source="erakond" target="vőim" weight="3.3333"/>
+      <edge id="94" source="erakond" target="valetamine" weight="3.0"/>
+      <edge id="95" source="korruptsioon" target="valetamine" weight="3.0"/>
+      <edge id="96" source="riik" target="valitsus" weight="4.0"/>
+      <edge id="97" source="riigikogu" target="riik" weight="2.6667"/>
+      <edge id="98" source="riigikogu" target="valitsus" weight="24.3333"/>
+      <edge id="99" source="skandaal" target="valitsus" weight="2.0"/>
+      <edge id="100" source="riigikogu" target="skandaal" weight="2.6667"/>
+      <edge id="101" source="poliitik" target="strateegia" weight="3.0"/>
+      <edge id="102" source="lubadused" target="seadused" weight="2.3333"/>
+      <edge id="103" source="maksud" target="seadused" weight="6.0"/>
+      <edge id="104" source="maksud" target="valimised" weight="4.0"/>
+      <edge id="105" source="seadused" target="valimised" weight="4.6667"/>
+      <edge id="106" source="demokraatia" target="seadused" weight="2.6667"/>
+      <edge id="107" source="demokraatia" target="valimised" weight="8.6667"/>
+      <edge id="108" source="rahvas" target="valimised" weight="2.0"/>
+      <edge id="109" source="demokraatia" target="riigikogu" weight="3.3333"/>
+      <edge id="110" source="otsused" target="vőim" weight="2.3333"/>
+      <edge id="111" source="areng" target="korruptsioon" weight="2.0"/>
+      <edge id="112" source="minister" target="poliitik" weight="4.6667"/>
+      <edge id="113" source="poliitik" target="raha" weight="2.3333"/>
+      <edge id="114" source="minister" target="raha" weight="4.0"/>
+      <edge id="115" source="minister" target="valitsus" weight="8.3333"/>
+      <edge id="116" source="kokkulepped" target="kompromiss" weight="2.3333"/>
+      <edge id="117" source="valitsemine" target="valitsus" weight="3.3333"/>
+      <edge id="118" source="minister" target="riigikogu" weight="10.6667"/>
+      <edge id="119" source="erakond" target="minister" weight="8.0"/>
+      <edge id="120" source="riigikogu" target="valitsemine" weight="2.6667"/>
+      <edge id="121" source="erakond" target="riigikogu" weight="17.6667"/>
+      <edge id="122" source="riigikogu" target="valimised" weight="12.6667"/>
+      <edge id="123" source="erakond" target="valitsemine" weight="3.0"/>
+      <edge id="124" source="erakond" target="valimised" weight="16.6667"/>
+      <edge id="125" source="valimised" target="vőim" weight="5.3333"/>
+      <edge id="126" source="ideoloogia" target="vőim" weight="3.6667"/>
+      <edge id="127" source="demokraatia" target="skandaal" weight="2.0"/>
+      <edge id="128" source="populism" target="valetamine" weight="2.6667"/>
+      <edge id="129" source="populism" target="riigikogu" weight="3.3333"/>
+      <edge id="130" source="minister" target="president" weight="4.3333"/>
+      <edge id="131" source="president" target="riigikogu" weight="6.0"/>
+      <edge id="132" source="kohalik omavalitsus" target="riigikogu" weight="3.0"/>
+      <edge id="133" source="erakond" target="lubadused" weight="4.0"/>
+      <edge id="134" source="valimised" target="valimiskampaania" weight="2.0"/>
+      <edge id="135" source="lubadused" target="valimised" weight="2.6667"/>
+      <edge id="136" source="peaminister" target="riigikogu" weight="7.6667"/>
+      <edge id="137" source="koalitsioon" target="valimised" weight="5.3333"/>
+      <edge id="138" source="opositsioon" target="valimised" weight="4.3333"/>
+      <edge id="139" source="erakond" target="koalitsioon" weight="4.6667"/>
+      <edge id="140" source="koalitsioon" target="valitsus" weight="5.3333"/>
+      <edge id="141" source="erakond" target="opositsioon" weight="8.0"/>
+      <edge id="142" source="opositsioon" target="valitsus" weight="4.6667"/>
+      <edge id="143" source="erakond" target="valitsus" weight="19.0"/>
+      <edge id="144" source="vastutus" target="ühiskond" weight="2.3333"/>
+      <edge id="145" source="juhtimine" target="ühiskond" weight="3.3333"/>
+      <edge id="146" source="poliitik" target="riigikogu" weight="13.3333"/>
+      <edge id="147" source="istung" target="riigikogu" weight="3.6667"/>
+      <edge id="148" source="erakond" target="poliitik" weight="8.3333"/>
+      <edge id="149" source="poliitik" target="valimised" weight="8.0"/>
+      <edge id="150" source="debatt" target="valimised" weight="3.6667"/>
+      <edge id="151" source="riigijuhtimine" target="riigikogu" weight="3.6667"/>
+      <edge id="152" source="riigijuhtimine" target="valimised" weight="3.0"/>
+      <edge id="153" source="valitsemine" target="vőim" weight="2.3333"/>
+      <edge id="154" source="juhtimine" target="kompromiss" weight="2.6667"/>
+      <edge id="155" source="kompromiss" target="koostöö" weight="2.0"/>
+      <edge id="156" source="koalitsioon" target="minister" weight="3.3333"/>
+      <edge id="157" source="demokraatia" target="riik" weight="2.6667"/>
+      <edge id="158" source="erakond" target="riik" weight="2.0"/>
+      <edge id="159" source="demokraatia" target="erakond" weight="3.3333"/>
+      <edge id="160" source="ambitsioon" target="mőjuvőim" weight="2.0"/>
+      <edge id="161" source="korruptsioon" target="skandaal" weight="2.0"/>
+      <edge id="162" source="juhtimine" target="vastutus" weight="2.0"/>
+      <edge id="163" source="petmine" target="valetamine" weight="2.6667"/>
+      <edge id="164" source="Kaja Kallas" target="riigikogu" weight="4.0"/>
+      <edge id="165" source="riigikaitse" target="riigikogu" weight="2.3333"/>
+      <edge id="166" source="president" target="valitsus" weight="3.6667"/>
+      <edge id="167" source="valimised" target="valitsus" weight="4.6667"/>
+      <edge id="168" source="president" target="valimised" weight="6.0"/>
+      <edge id="169" source="erakond" target="president" weight="4.3333"/>
+      <edge id="170" source="raha" target="valetamine" weight="2.0"/>
+      <edge id="171" source="EKRE" target="Kaja Kallas" weight="2.0"/>
+      <edge id="172" source="maksud" target="valitsus" weight="3.6667"/>
+      <edge id="173" source="sisepoliitika" target="välispoliitika" weight="3.0"/>
+      <edge id="174" source="poliitik" target="valitsus" weight="9.0"/>
+      <edge id="175" source="poliitik" target="seadused" weight="3.6667"/>
+      <edge id="176" source="riigikogu" target="seadused" weight="5.0"/>
+      <edge id="177" source="maksud" target="riigikogu" weight="2.3333"/>
+      <edge id="178" source="seadused" target="valitsus" weight="7.3333"/>
+      <edge id="179" source="riik" target="seadused" weight="2.3333"/>
+      <edge id="180" source="riik" target="valimised" weight="2.3333"/>
+      <edge id="181" source="lehmakauplemine" target="obstruktsioon" weight="2.0"/>
+      <edge id="182" source="eelarve" target="lehmakauplemine" weight="2.0"/>
+      <edge id="183" source="partei" target="riigikogu" weight="3.6667"/>
+      <edge id="184" source="partei" target="valimised" weight="6.6667"/>
+      <edge id="185" source="eelarve" target="riigikogu" weight="4.0"/>
+      <edge id="186" source="majanduspoliitika" target="rahanduspoliitika" weight="2.0"/>
+      <edge id="187" source="hariduspoliitika" target="majanduspoliitika" weight="2.3333"/>
+      <edge id="188" source="Toompea" target="riigikogu" weight="4.6667"/>
+      <edge id="189" source="kampaania" target="valimised" weight="3.3333"/>
+      <edge id="190" source="valitsus" target="vőim" weight="3.3333"/>
+      <edge id="191" source="erakond" target="kohalik omavalitsus" weight="2.6667"/>
+      <edge id="192" source="määrus" target="seadused" weight="3.0"/>
+      <edge id="193" source="koalitsioon" target="riigikogu" weight="4.0"/>
+      <edge id="194" source="opositsioon" target="riigikogu" weight="6.3333"/>
+      <edge id="195" source="opositsioon" target="president" weight="2.0"/>
+      <edge id="196" source="peaminister" target="president" weight="4.3333"/>
+      <edge id="197" source="peaminister" target="valitsus" weight="4.3333"/>
+      <edge id="198" source="minister" target="peaminister" weight="7.3333"/>
+      <edge id="199" source="riik" target="valitsemine" weight="2.3333"/>
+      <edge id="200" source="demokraatia" target="valitsus" weight="4.6667"/>
+      <edge id="201" source="parlament" target="valitsus" weight="9.6667"/>
+      <edge id="202" source="erakond" target="seadused" weight="3.6667"/>
+      <edge id="203" source="demokraatia" target="seadusandlus" weight="3.0"/>
+      <edge id="204" source="demokraatia" target="partei" weight="3.6667"/>
+      <edge id="205" source="partei" target="seadusandlus" weight="2.3333"/>
+      <edge id="206" source="partei" target="vőim" weight="2.3333"/>
+      <edge id="207" source="debatt" target="vőim" weight="2.0"/>
+      <edge id="208" source="korruptsioon" target="valimised" weight="3.0"/>
+      <edge id="209" source="korruptsioon" target="poliitik" weight="2.6667"/>
+      <edge id="210" source="partei" target="valitsus" weight="7.0"/>
+      <edge id="211" source="partei" target="vőimuvőitlus" weight="2.0"/>
+      <edge id="212" source="poliitik" target="vőim" weight="2.0"/>
+      <edge id="213" source="parlament" target="riigikogu" weight="5.3333"/>
+      <edge id="214" source="erakond" target="parlament" weight="5.0"/>
+      <edge id="215" source="erakond" target="peaminister" weight="4.6667"/>
+      <edge id="216" source="kohalik omavalitsus" target="peaminister" weight="2.3333"/>
+      <edge id="217" source="ministeerium" target="riigikogu" weight="4.3333"/>
+      <edge id="218" source="eelnőu" target="istung" weight="2.0"/>
+      <edge id="219" source="minister" target="valimised" weight="5.6667"/>
+      <edge id="220" source="istung" target="minister" weight="2.3333"/>
+      <edge id="221" source="erakond" target="partei" weight="4.0"/>
+      <edge id="222" source="minister" target="parlament" weight="3.3333"/>
+      <edge id="223" source="demokraatia" target="őigusriik" weight="2.0"/>
+      <edge id="224" source="autokraatia" target="demokraatia" weight="2.0"/>
+      <edge id="225" source="demokraatia" target="diktatuur" weight="2.0"/>
+      <edge id="226" source="vaidlused" target="valimised" weight="2.0"/>
+      <edge id="227" source="erakond" target="populism" weight="2.0"/>
+      <edge id="228" source="populism" target="valimised" weight="4.3333"/>
+      <edge id="229" source="peaminister" target="skandaal" weight="2.0"/>
+      <edge id="230" source="korruptsioon" target="peaminister" weight="2.6667"/>
+      <edge id="231" source="Euroopa Liit" target="NATO" weight="2.0"/>
+      <edge id="232" source="peaminister" target="valimised" weight="3.0"/>
+      <edge id="233" source="minister" target="opositsioon" weight="2.3333"/>
+      <edge id="234" source="ministeerium" target="minister" weight="4.3333"/>
+      <edge id="235" source="erakond" target="ministeerium" weight="3.0"/>
+      <edge id="236" source="Keskerakond" target="Reformierakond" weight="2.0"/>
+      <edge id="237" source="parlament" target="president" weight="3.0"/>
+      <edge id="238" source="korruptsioon" target="president" weight="3.3333"/>
+      <edge id="239" source="partei" target="peaminister" weight="2.6667"/>
+      <edge id="240" source="rahu" target="sőda" weight="2.0"/>
+      <edge id="241" source="tsirkus" target="valetamine" weight="2.0"/>
+      <edge id="242" source="eelarve" target="maksud" weight="3.0"/>
+      <edge id="243" source="eelarve" target="raha" weight="3.6667"/>
+      <edge id="244" source="parlament" target="valimised" weight="3.3333"/>
+      <edge id="245" source="parlament" target="vőim" weight="2.6667"/>
+      <edge id="246" source="president" target="raha" weight="2.0"/>
+      <edge id="247" source="raha" target="riigikogu" weight="2.0"/>
+      <edge id="248" source="erakond" target="maksud" weight="2.3333"/>
+      <edge id="249" source="korruptsioon" target="valitsus" weight="3.3333"/>
+      <edge id="250" source="hääletamine" target="valimised" weight="3.6667"/>
+      <edge id="251" source="erakond" target="hääletamine" weight="2.0"/>
+      <edge id="252" source="kokkulepped" target="lubadused" weight="2.0"/>
+      <edge id="253" source="diplomaatia" target="välissuhted" weight="2.0"/>
+      <edge id="254" source="seadusandlus" target="valimised" weight="2.0"/>
+      <edge id="255" source="riigikogu" target="vaidlused" weight="2.0"/>
+      <edge id="256" source="sőda" target="valitsus" weight="3.0"/>
+      <edge id="257" source="suhted" target="valitsus" weight="2.0"/>
+      <edge id="258" source="raha" target="vőim" weight="3.6667"/>
+      <edge id="259" source="EKRE" target="Reformierakond" weight="3.3333"/>
+      <edge id="260" source="korruptsioon" target="vőimuvőitlus" weight="2.6667"/>
+      <edge id="261" source="ministeerium" target="valimised" weight="3.3333"/>
+      <edge id="262" source="demokraatia" target="valitsemine" weight="4.0"/>
+      <edge id="263" source="demokraatia" target="korruptsioon" weight="3.3333"/>
+      <edge id="264" source="Toompea" target="poliitik" weight="2.0"/>
+      <edge id="265" source="riigikogu" target="räpane" weight="2.0"/>
+      <edge id="266" source="korruptsioon" target="riigikogu" weight="2.0"/>
+      <edge id="267" source="debatt" target="obstruktsioon" weight="2.0"/>
+      <edge id="268" source="erakond" target="obstruktsioon" weight="2.6667"/>
+      <edge id="269" source="raha" target="valimised" weight="2.6667"/>
+      <edge id="270" source="korruptsioon" target="raha" weight="2.0"/>
+      <edge id="271" source="eelnőu" target="riigikogu" weight="2.0"/>
+      <edge id="272" source="eelnőu" target="seadused" weight="3.0"/>
+      <edge id="273" source="parempoolsus" target="vasakpoolsus" weight="3.0"/>
+      <edge id="274" source="demokraatia" target="vastutus" weight="2.0"/>
+      <edge id="275" source="eelnőu" target="otsused" weight="2.0"/>
+      <edge id="276" source="demokraatia" target="riigijuhtimine" weight="2.0"/>
+      <edge id="277" source="ministeerium" target="seadused" weight="2.0"/>
+      <edge id="278" source="parempoolne" target="vasakpoolne" weight="3.0"/>
+      <edge id="279" source="ministeerium" target="peaminister" weight="3.6667"/>
+      <edge id="280" source="ministeerium" target="vőim" weight="2.0"/>
+      <edge id="281" source="populism" target="rahvas" weight="2.0"/>
+      <edge id="282" source="minister" target="riik" weight="2.0"/>
+      <edge id="283" source="partei" target="riik" weight="2.0"/>
+      <edge id="284" source="seadused" target="vőim" weight="5.3333"/>
+      <edge id="285" source="lubadused" target="valetamine" weight="2.6667"/>
+      <edge id="286" source="Isamaa" target="sotsiaaldemokraadid" weight="2.0"/>
+      <edge id="287" source="kohalik omavalitsus" target="valimised" weight="2.0"/>
+      <edge id="288" source="kohalik omavalitsus" target="poliitik" weight="2.0"/>
+      <edge id="289" source="juhtimine" target="riik" weight="3.0"/>
+      <edge id="290" source="otsused" target="valikud" weight="2.6667"/>
+      <edge id="291" source="partei" target="president" weight="2.0"/>
+      <edge id="292" source="korruptsioon" target="vőim" weight="3.3333"/>
+      <edge id="293" source="poliitik" target="riik" weight="3.0"/>
+      <edge id="294" source="hääletamine" target="opositsioon" weight="2.0"/>
+      <edge id="295" source="konservatiivid" target="liberaalid" weight="2.0"/>
+      <edge id="296" source="eelarve" target="poliitik" weight="2.0"/>
+      <edge id="297" source="ministeerium" target="valitsus" weight="3.6667"/>
+      <edge id="298" source="konservatiivne" target="liberaalne" weight="3.0"/>
+      <edge id="299" source="lubadused" target="vőim" weight="2.3333"/>
+      <edge id="300" source="raha" target="seadused" weight="2.0"/>
+      <edge id="301" source="koalitsioon" target="vőim" weight="2.6667"/>
+      <edge id="302" source="eelarve" target="valitsus" weight="2.0"/>
+      <edge id="303" source="minister" target="vőim" weight="3.6667"/>
+      <edge id="304" source="demokraatia" target="huvid" weight="2.0"/>
+      <edge id="305" source="riik" target="ühiskond" weight="3.0"/>
+      <edge id="306" source="maksud" target="peaminister" weight="2.0"/>
+      <edge id="307" source="näilisus" target="vastandumine" weight="2.0"/>
+      <edge id="308" source="Euroopa" target="Venemaa" weight="2.0"/>
+      <edge id="309" source="räpane" target="vőim" weight="2.0"/>
+      <edge id="310" source="korruptsioon" target="räpane" weight="2.0"/>
+      <edge id="311" source="partei" target="poliitik" weight="3.3333"/>
+      <edge id="312" source="parlament" target="peaminister" weight="3.0"/>
+      <edge id="313" source="konservatism" target="liberalism" weight="2.0"/>
+      <edge id="314" source="erakond" target="kokkulepped" weight="2.0"/>
+      <edge id="315" source="erakond" target="fraktsioon" weight="4.3333"/>
+      <edge id="316" source="kokkulepped" target="riigikogu" weight="2.0"/>
+      <edge id="317" source="kaitsepoliitika" target="välispoliitika" weight="3.0"/>
+      <edge id="318" source="sotsiaalpoliitika" target="välispoliitika" weight="2.0"/>
+      <edge id="319" source="kaitsepoliitika" target="sotsiaalpoliitika" weight="2.0"/>
+      <edge id="320" source="rahanduspoliitika" target="sotsiaalpoliitika" weight="2.0"/>
+      <edge id="321" source="kultuuripoliitika" target="sotsiaalpoliitika" weight="2.0"/>
+      <edge id="322" source="demokraatia" target="polis" weight="2.6667"/>
+      <edge id="323" source="istung" target="komisjon" weight="2.0"/>
+      <edge id="324" source="valitsus" target="volikogu" weight="3.3333"/>
+      <edge id="325" source="poliitik" target="politoloogia" weight="2.3333"/>
+      <edge id="326" source="obstruktsioon" target="populism" weight="2.3333"/>
+      <edge id="327" source="opositsioon" target="vőim" weight="2.3333"/>
+      <edge id="328" source="koalitsioon" target="obstruktsioon" weight="2.0"/>
+      <edge id="329" source="obstruktsioon" target="opositsioon" weight="2.3333"/>
+      <edge id="330" source="erakond" target="poliitbroiler" weight="2.0"/>
+      <edge id="331" source="erakond" target="konservatiivne" weight="2.0"/>
+      <edge id="332" source="hääletus" target="valimised" weight="2.3333"/>
+      <edge id="333" source="parlament" target="seadused" weight="2.6667"/>
+      <edge id="334" source="huvid" target="kompromiss" weight="2.3333"/>
+      <edge id="335" source="partei" target="vaidlused" weight="2.0"/>
+      <edge id="336" source="kriis" target="sőda" weight="2.0"/>
+      <edge id="337" source="maksud" target="toetused" weight="2.0"/>
+    </edges>
+  </graph>
+</gexf>
