@@ -3,7 +3,7 @@
 Sõna *poliitika* võrgustikud GEXF-vormingus failidena, vaadatavad Gephi programmis ja Gephi Lite veebilehel. Võrgustikud on loodud magistritöö „Sõna *poliitika* assotsiatsioonid loetelukatse põhjal“ raames.
 
 ## Kuidas vaadata
-Klõpsa allolevale lingile. Võrgustik avaneb [Gephi Lite'i](https://lite.gephi.org) veebilehel,
+Klõpsa allolevale lingile. Võrgustik avaneb [Gephi Lite](https://lite.gephi.org) veebilehel,
 midagi pole vaja sel juhul alla laadida. Sõlmedel saab hiirega liikuda ja suumida, vasakult menüüst saab
 muuta välimust ja filtreid ning ülal saab vaadata võrgustiku andmetabelit (Data). Sõlmed vastavad sõnadele,
 sõlme peale liikudes on näha, milliste teiste sõnadega on see võrgustikus seotud.
