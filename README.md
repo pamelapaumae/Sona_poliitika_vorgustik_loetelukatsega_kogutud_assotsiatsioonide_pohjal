@@ -4,8 +4,7 @@ Sõna *poliitika* võrgustikud GEXF-vormingus failidena, vaadatavad Gephi progra
 
 ## Kuidas vaadata
 Klõpsa allolevale lingile. Võrgustik avaneb [Gephi Lite](https://lite.gephi.org) veebilehel,
-midagi pole vaja sel juhul alla laadida. Sõlmedel saab hiirega liikuda ja suumida, vasakult menüüst saab
-muuta välimust ja filtreid ning ülal saab vaadata võrgustiku andmetabelit (Data). Sõlmed vastavad sõnadele,
+midagi pole vaja sel juhul alla laadida. Sõlmedel saab hiirega liikuda ja suumida. Sõlmed vastavad sõnadele,
 sõlme peale liikudes on näha, milliste teiste sõnadega on see võrgustikus seotud.
 
 - [*Poliitika* tähendusvõrgustik üldtasandil](https://lite.gephi.org/?file=https://raw.githubusercontent.com/pamelapaumae/Sona_poliitika_vorgustik_loetelukatsega_kogutud_assotsiatsioonide_pohjal/refs/heads/main/V%C3%B5rgustik%201.%20Poliitika%20t%C3%A4hendusv%C3%B5rgustik%20%C3%BCldtasandil.gexf)
