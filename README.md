@@ -21,4 +21,5 @@ Kui võrgustike lingid ei avane, teen nii:
 
 
 Faile saab alla laadida ja avada ka Gephi programmis. Programmi saab alla laadida [siit](https://gephi.org).
+
 NB! Gephi Lite veebilehel näeb võrgustikke lihtsustatud kujul. Täpsemal kujul võrgustike vaatamiseks tuleb kasutada Gephi programmi.
