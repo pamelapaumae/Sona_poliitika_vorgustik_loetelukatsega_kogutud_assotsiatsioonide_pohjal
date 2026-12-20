@@ -12,7 +12,7 @@ võrgustiku genereerimiseks kasutatud andmetabelit, kui klõpsata võrgustiku ko
 
 
 Küljepaneelist on võimalik tulemusi soovi korral filtreerida, näiteks kuvada üksnes seoseid, mille kaal on 4. Selleks 
-vali "Filters" ja klõpsa "Add filter". Seejärel vali "Edge attributes" all "Weight" ja sisesta "From" lahtris numbriks 4.
+vali "Filters" → klõpsa "Add filter" → vali "Edge attributes" all "Weight" → sisesta "From" lahtris numbriks 4.
 
 
 
