@@ -19,6 +19,6 @@ Selleks vali "Filters" → klõpsa "Add filter" → vali "Edge attributes" all "
 
 
 
-Faile saab alla laadida ja avada ka Gephi programmis. Programmi saab alla laadida [siin](https://gephi.org).
+Võrgustikkku saab vaadata ka Gephi programmis. Selleks lae alla GEPHI-vormingus failid ja ava need Gephi programmis. Programmi saab alla laadida [siin](https://gephi.org).
 
 NB! Gephi Lite veebilehel näeb võrgustikke lihtsustatud kujul. Täpsemal kujul võrgustike vaatamiseks tuleb kasutada Gephi programmi.
